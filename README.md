@@ -1,1 +1,0 @@
-# ryuyg.github.io
